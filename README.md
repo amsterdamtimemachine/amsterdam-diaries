@@ -6,7 +6,7 @@
 
 ### Prerequisites
 
-- **Node.js** (version 22.23.5)
+- **Node.js** (version 22.24.0)
 - **NPM**
 - **Docker** (To run the database)
 
